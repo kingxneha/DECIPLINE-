@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Productivity Schedule</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+            color: #333;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 2.5rem;
+        }
+        
+        .subtitle {
+            color: #7f8c8d;
+            font-size: 1.2rem;
+        }
+        
+        .schedule-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        
+        .time-block {
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .time-block:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+        
+        .time {
+            font-weight: bold;
+            font-size: 1.1rem;
+            color: #2c3e50;
+            margin-bottom: 10px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #eee;
+        }
+        
+        .activity {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .activity-icon {
+            font-size: 1.5rem;
+            margin-right: 8px;
+        }
+        
+        .focus {
+            color: #7f8c8d;
+            margin-bottom: 10px;
+            font-style: italic;
+        }
+        
+        .tools {
+            background-color: #f8f9fa;
+            padding: 10px;
+            border-radius: 5px;
+            font-size: 0.9rem;
+            border-left: 3px solid #3498db;
+        }
+        
+        .category-ai {
+            border-top: 4px solid #e74c3c;
+        }
+        
+        .category-break {
+            border-top: 4px solid #f39c12;
+        }
+        
+        .category-forex {
+            border-top: 4px solid #2ecc71;
+        }
+        
+        .category-lunch {
+            border-top: 4px solid #9b59b6;
+        }
+        
+        .category-english {
+            border-top: 4px solid #3498db;
+        }
+        
+        .category-excel {
+            border-top: 4px solid #1abc9c;
+        }
+        
+        .category-video {
+            border-top: 4px solid #e67e22;
+        }
+        
+        .category-dinner {
+            border-top: 4px solid #34495e;
+        }
+        
+        .category-review {
+            border-top: 4px solid #8e44ad;
+        }
+        
+        .category-leisure {
+            border-top: 4px solid #16a085;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: white;
+            padding: 20px;
+        }
+        
+        @media (max-width: 768px) {
+            .schedule-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Daily Productivity Schedule</h1>
+            <p class="subtitle">A balanced day focused on learning, trading, and content creation</p>
+        </header>
+        
+        <div class="schedule-grid">
+            <!-- Morning Setup -->
+            <div class="time-block category-break">
+                <div class="time">8:00 AM - 8:30 AM</div>
+                <div class="activity">Morning Setup & Fuel</div>
+                <div class="focus">Prepare for the day, light breakfast. Review goals for the day.</div>
+                <div class="tools">Notepad, Planner</div>
+            </div>
+            
+            <!-- AI Learning -->
+            <div class="time-block category-ai">
+                <div class="time">8:30 AM - 10:00 AM</div>
+                <div class="activity"><span class="activity-icon">🎯</span> Deep Work Block 1: AI Learning</div>
+                <div class="focus">Focused learning on a specific AI concept (e.g., neural networks, a new library, or a coding tutorial).</div>
+                <div class="tools">Online course, documentation, coding IDE</div>
+            </div>
+            
+            <!-- Break -->
+            <div class="time-block category-break">
+                <div class="time">10:00 AM - 10:15 AM</div>
+                <div class="activity">Break & Movement</div>
+                <div class="focus">Quick stretch, grab a drink. Clear your head before the next focus area.</div>
+                <div class="tools">Water, stretching space</div>
+            </div>
+            
+            <!-- Forex Analysis -->
+            <div class="time-block category-forex">
+                <div class="time">10:15 AM - 11:45 AM</div>
+                <div class="activity"><span class="activity-icon">📈</span> Forex Trading: Analysis</div>
+                <div class="focus">Market Analysis: Review charts, identify potential trades, read news relevant to your currency pairs.</div>
+                <div class="tools">Trading platform, financial news sites (Avoid active trading in this block)</div>
+            </div>
+            
+            <!-- Lunch -->
+            <div class="time-block category-lunch">
+                <div class="time">11:45 AM - 12:45 PM</div>
+                <div class="activity">Lunch & Short Rest</div>
+                <div class="focus">A real break away from screens. Relax and recharge.</div>
+                <div class="tools">Food, comfortable space</div>
+            </div>
+            
+            <!-- English Learning -->
+            <div class="time-block category-english">
+                <div class="time">12:45 PM - 2:15 PM</div>
+                <div class="activity"><span class="activity-icon">📚</span> English Learning</div>
+                <div class="focus">Focus on one skill: Mon/Wed/Fri: Speaking/Conversation practice. Tue/Thu/Sat: Grammar/Vocabulary study.</div>
+                <div class="tools">Language exchange partner, grammar textbook, Duolingo, etc.</div>
+            </div>
+            
+            <!-- Break -->
+            <div class="time-block category-break">
+                <div class="time">2:15 PM - 2:30 PM</div>
+                <div class="activity">Break</div>
+                <div class="focus">Quick eye rest and stretch.</div>
+                <div class="tools">Water, stretching space</div>
+            </div>
+            
+            <!-- Excel Practice -->
+            <div class="time-block category-excel">
+                <div class="time">2:30 PM - 3:30 PM</div>
+                <div class="activity"><span class="activity-icon">📊</span> Excel Practice</div>
+                <div class="focus">Learn a new function, practice data analysis, or work on a small project (e.g., tracking your trading/learning progress).</div>
+                <div class="tools">Excel software, online tutorials</div>
+            </div>
+            
+            <!-- Video Editing -->
+            <div class="time-block category-video">
+                <div class="time">3:30 PM - 6:00 PM</div>
+                <div class="activity"><span class="activity-icon">🎬</span> Video Editing (3 Videos)</div>
+                <div class="focus">Dedicated time to edit your three videos. Focus on batch processing (e.g., cut all three, then add music to all three).</div>
+                <div class="tools">Video editing software (e.g., Premiere Pro, DaVinci Resolve)</div>
+            </div>
+            
+            <!-- Dinner -->
+            <div class="time-block category-dinner">
+                <div class="time">6:00 PM - 7:00 PM</div>
+                <div class="activity">Dinner</div>
+                <div class="focus">Time to eat and relax completely. Keep work discussion out of this time.</div>
+                <div class="tools">Food, comfortable space</div>
+            </div>
+            
+            <!-- Forex Execution -->
+            <div class="time-block category-forex">
+                <div class="time">7:00 PM - 8:00 PM</div>
+                <div class="activity"><span class="activity-icon">📈</span> Forex Trading: Execution/Review</div>
+                <div class="focus">Execution: Place or monitor trades based on your morning analysis. Review: Journal trades from the day or week.</div>
+                <div class="tools">Trading platform, trading journal</div>
+            </div>
+            
+            <!-- Review -->
+            <div class="time-block category-review">
+                <div class="time">8:00 PM - 9:00 PM</div>
+                <div class="activity"><span class="activity-icon">⭐</span> Review & Light Learning</div>
+                <div class="focus">Review: Go over notes from your AI and English sessions. Plan: Outline the next day's tasks.</div>
+                <div class="tools">Notepad, Planner app</div>
+            </div>
+            
+            <!-- Leisure -->
+            <div class="time-block category-leisure">
+                <div class="time">9:00 PM - 10:00 PM</div>
+                <div class="activity">Leisure/Wind Down</div>
+                <div class="focus">Hobbies, reading, light exercise, or family time.</div>
+                <div class="tools">Books, hobby materials</div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>Designed for productivity and balanced learning | © 2023</p>
+        </footer>
+    </div>
+</body>
+</html>
